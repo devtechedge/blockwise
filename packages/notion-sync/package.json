@@ -11,5 +11,5 @@
   "bin": { "blockwise-sync": "dist/cli.js" },
   "scripts": { "build": "tsc -p tsconfig.json", "typecheck": "tsc -p tsconfig.json --noEmit", "test": "vitest run" },
   "dependencies": { "@blockwise/core": "workspace:*", "@notionhq/client": "^5.3.0" },
-  "devDependencies": { "typescript": "^5.6.3", "vitest": "^3.2.4" }
+  "devDependencies": { "typescript": "^5.6.3", "vitest": "^4.1.11" }
 }
